@@ -1,5 +1,4 @@
 provider "google" {
-    credentials = "gcp.json"
     project = "isn2025-2"
     region = "southamerica-east1"
 }
